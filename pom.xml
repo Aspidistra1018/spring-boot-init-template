@@ -112,7 +112,7 @@
         <spring.boot.admin.client.version>2.7.9</spring.boot.admin.client.version>
         <canal.version>1.1.7</canal.version>
         <!-- 插件版本 -->
-        <maven.compiler.plugin.verison>3.13.0</maven.compiler.plugin.verison>
+        <maven.compiler.plugin.version>3.13.0</maven.compiler.plugin.version>
         <!-- 【其他】修复警告 -->
         <antlr.fix.version>4.10.1</antlr.fix.version>
     </properties>
@@ -682,7 +682,7 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
-                <version>${maven.compiler.plugin.verison}</version>
+                <version>${maven.compiler.plugin.version}</version>
                 <configuration>
                     <source>${java.version}</source>
                     <target>${java.version}</target>

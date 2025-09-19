@@ -8,6 +8,8 @@ import top.sharehome.springbootinittemplate.utils.sensitive.SensitiveWordUtils;
 
 import java.util.List;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 /**
  * 测试敏感词类
  *
@@ -79,6 +81,10 @@ public class SensitiveTest {
         System.out.println("DesensitizedUtils.ipv4(ipv4) = " + DesensitizedUtils.ipv4(ipv4));
         String ipv6 = "0:0:0:0:0:0:0:1";
         System.out.println("DesensitizedUtils.ipv6(ipv6) = " + DesensitizedUtils.ipv6(ipv6));
+        String shortLoopback = "::1";
+        assertEquals("*:*:*:*:*:*:*:*", DesensitizedUtils.ipv6(shortLoopback));
+        String fullIpv6 = "1234:1234:1234:1234:1234:1234:1234:1234";
+        assertEquals("1234:*:*:*:*:*:*:*", DesensitizedUtils.ipv6(fullIpv6));
         String mac = "00:00:00:00:00:00";
         System.out.println("DesensitizedUtils.mac(mac) = " + DesensitizedUtils.mac(mac));
     }

@@ -45,7 +45,7 @@ public enum ReturnCode {
     USERNAME_ALREADY_EXISTS(11001, "账号名称已经存在"),
 
     /**
-     * 账户名称包含特殊字符 11002
+     * 密码和二次密码不相同 11002
      */
     PASSWORD_AND_SECONDARY_PASSWORD_NOT_SAME(11002, "密码和二次密码不相同"),
 

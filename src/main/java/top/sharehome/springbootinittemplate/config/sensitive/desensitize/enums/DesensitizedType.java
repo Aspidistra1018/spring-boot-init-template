@@ -180,7 +180,7 @@ public enum DesensitizedType {
         if (temp.startsWith("::")) {
             return "*:*:*:*:*:*:*:*";
         }
-        String start = temp.split(":")[1];
+        String start = temp.split(":")[0];
         return start + ":*:*:*:*:*:*:*";
     }),
 
