@@ -78,7 +78,10 @@ public class NetUtils {
         if (ipAddress == null) {
             return "127.0.0.1";
         }
-        return "0:0:0:0:0:0:0:1".equals(ipAddress) ? "127.0.0.1" : ipAddress;
+        if ("0:0:0:0:0:0:0:1".equals(ipAddress) || "::1".equals(ipAddress)) {
+            return "127.0.0.1";
+        }
+        return ipAddress;
     }
 
     /**
